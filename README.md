@@ -1,4 +1,5 @@
-# RTX 5060 (Blackwell `sm_120`) + WSL2 + Hashcat
+
+<img width="1279" height="720" alt="image" src="https://github.com/user-attachments/assets/3b23dd29-7e4e-4d50-aa42-6fea495e22df" />
 
 [![Platform](https://img.shields.io/badge/Platform-WSL2%20%7C%20Kali%20Linux-blue?style=flat-square)]()
 [![GPU](https://img.shields.io/badge/GPU-RTX%205060%20(Blackwell%20sm__120)-76B900?style=flat-square)]()
